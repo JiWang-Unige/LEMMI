@@ -1,0 +1,10 @@
+services:
+  - docker:dind
+build and run:
+  image: quay.io/ezlab/lemmici
+  script:
+     - dockerd --iptables=false &
+     - sleep 5
+     - tests/test.sh
+
+
